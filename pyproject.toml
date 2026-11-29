@@ -1,6 +1,6 @@
 [project]
 name = "entirius-django-accounts-export-to-magento-api"
-version = "2.0.0"
+version = "2.0.1"
 description = "Customer account export from Entirius to a Magento 2 store over the Magento REST API, in bulk requests"
 keywords = ["django", "magento", "magento2", "customers", "account-export", "ecommerce", "entirius"]
 classifiers = [
