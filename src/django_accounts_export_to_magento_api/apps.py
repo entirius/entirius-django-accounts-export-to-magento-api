@@ -8,3 +8,5 @@ from django.apps import AppConfig
 class DjangoAccountsExportToMagentoApiConfig(AppConfig):
     default_auto_field = "django.db.models.BigAutoField"
     name = "django_accounts_export_to_magento_api"
+    verbose_name = "Accounts Export to Magento"
+    is_volkanos = True
